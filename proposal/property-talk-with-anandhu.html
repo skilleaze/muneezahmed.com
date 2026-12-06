@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proposal – Website Admin Panel for Property Talk with Anandhu | Muneez Ahmed</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Proposal for Property Talk with Anandhu: a complete website admin panel with analytics, property listings, blogs, lead management and SEO.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0f0f0f;--card:#1a1a1a;--line:#333;--fg:#f0f0f0;--muted:#a8a8a8;--soft:#c8c8c8;--dim:#888;--cyan:#00d4ff;--wa:#25d366}
+*{box-sizing:border-box}
+html{font-size:15px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;-webkit-font-smoothing:antialiased;line-height:1.5}
+h1,h2,h3,p{margin:0}
+a{color:var(--cyan);text-decoration:none}
+a:hover{color:var(--fg)}
+button,input{font-family:inherit}
+.wrap{max-width:900px;margin:0 auto;padding:3rem 1.5rem 5rem;display:flex;flex-direction:column;gap:3.5rem}
+header.top{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding-bottom:1.5rem;border-bottom:1px solid var(--line)}
+header.top .brand{font-weight:700;font-size:1.1rem;color:var(--fg)}
+.meta{display:flex;gap:1.5rem;flex-wrap:wrap;font-size:.85rem;color:var(--muted)}
+section{display:flex;flex-direction:column;gap:1.25rem}
+.pill{display:inline-flex;align-self:flex-start;padding:.35rem .85rem;border:1px solid rgba(0,212,255,.3);background:rgba(0,212,255,.08);color:var(--cyan);border-radius:9999px;font-size:.8rem;font-weight:500}
+h1{font-size:clamp(2.2rem,5vw,3.4rem);line-height:1.08;font-weight:700;letter-spacing:-.02em;text-wrap:pretty}
+h2{font-size:1.6rem;font-weight:700;letter-spacing:-.01em}
+h3{font-size:1.15rem;font-weight:600}
+.lead{font-size:1.15rem;line-height:1.6;color:var(--muted);max-width:680px;text-wrap:pretty}
+.sub{color:var(--muted);line-height:1.6;max-width:720px}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.grid.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:1rem;padding:1.4rem 1.5rem;display:flex;flex-direction:column;gap:.6rem}
+.card.sm{border-radius:.875rem;padding:1.1rem 1.25rem;gap:.3rem}
+.label{font-size:.8rem;color:var(--muted)}
+.num{font-size:.8rem;font-weight:600;color:var(--cyan)}
+.big{font-weight:700;font-size:1.4rem}
+ul.list{margin:0;padding-left:1.1rem;display:flex;flex-direction:column;gap:.45rem;color:var(--soft);font-size:.95rem;line-height:1.5}
+.card p{color:var(--soft);font-size:.95rem;line-height:1.55}
+.kw{display:flex;flex-wrap:wrap;gap:.4rem}
+.kw span{font-size:.8rem;padding:.25rem .6rem;border-radius:9999px;background:#111;border:1px solid var(--line);color:var(--soft)}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+.tbl{background:var(--card);border:1px solid var(--line);border-radius:1rem;overflow:hidden}
+.tbl th{font-weight:400;font-size:.8rem;color:var(--muted);text-align:left;padding:.9rem 1.25rem;border-bottom:1px solid var(--line)}
+.tbl td{padding:1rem 1.25rem;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl tr:last-child td{border-bottom:0}
+.tbl .r{text-align:right;white-space:nowrap}
+.tbl tr.total td{background:rgba(0,212,255,.06);font-weight:700}
+.strike{color:var(--dim);text-decoration:line-through}
+.cy{color:var(--cyan)}
+.note{font-size:.85rem;color:var(--muted);line-height:1.6}
+.tag{padding:.3rem .75rem;background:var(--cyan);color:var(--bg);border-radius:9999px;font-size:.8rem;font-weight:700}
+.bank{display:grid;grid-template-columns:auto 1fr auto;gap:.2rem 1rem;align-items:center;font-size:.95rem}
+.bank dt{color:var(--muted);font-size:.85rem}
+.bank dd{margin:0;font-weight:600;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.01em;word-break:break-all}
+.copy{background:none;border:1px solid var(--line);color:var(--cyan);border-radius:.4rem;padding:.25rem .55rem;font-size:.75rem;cursor:pointer}
+.copy:hover{border-color:var(--cyan)}
+ol.terms{margin:0;padding-left:1.2rem;display:flex;flex-direction:column;gap:.6rem;color:var(--soft);font-size:.93rem;line-height:1.6}
+.timeline{display:flex;flex-direction:column;gap:0;border-left:2px solid var(--line);margin-left:.4rem}
+.step{position:relative;padding:0 0 1.3rem 1.5rem}
+.step:before{content:"";position:absolute;left:-7px;top:.35rem;width:12px;height:12px;border-radius:50%;background:var(--cyan)}
+.step b{display:block;margin-bottom:.2rem}
+.step p{color:var(--soft);font-size:.95rem}
+form.sign{background:var(--card);border:1px solid var(--line);border-radius:1rem;padding:1.5rem;display:flex;flex-direction:column;gap:1rem}
+form.sign label.f{display:flex;flex-direction:column;gap:.4rem;font-size:.85rem;color:var(--muted)}
+form.sign input[type=text],form.sign input[type=email],form.sign input[type=tel]{background:var(--bg);border:1px solid var(--line);border-radius:.5rem;padding:.75rem .9rem;color:var(--fg);font-size:.95rem}
+form.sign input:focus{outline:none;border-color:var(--cyan)}
+canvas#sig{width:100%;height:170px;background:#fff;border:1px solid var(--line);border-radius:.5rem;touch-action:none;cursor:crosshair;display:block}
+.agree{display:flex;gap:.6rem;align-items:flex-start;font-size:.92rem;color:var(--soft);line-height:1.5;cursor:pointer}
+.agree input{margin-top:.25rem;accent-color:var(--cyan);width:16px;height:16px;flex:none}
+.btn{border:0;border-radius:.5rem;padding:.9rem 1.5rem;font-size:1rem;font-weight:600;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-1px)}
+.btn.primary{background:var(--cyan);color:var(--bg)}
+.btn.primary:hover{box-shadow:0 10px 30px rgba(0,212,255,.25)}
+.btn.wa{background:var(--wa);color:#0f0f0f}
+.btn.ghost{background:none;border:1px solid var(--line);color:var(--fg)}
+.err{font-size:.85rem;color:#ff6b6b;min-height:1em}
+.done{background:var(--card);border:1px solid rgba(0,212,255,.35);border-radius:1rem;padding:2rem 1.5rem;display:none;flex-direction:column;gap:.8rem;animation:in .3s ease}
+.done.show{display:flex}
+.check{width:44px;height:44px;border-radius:9999px;background:var(--cyan);color:var(--bg);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:1.3rem}
+.actions{display:flex;gap:.75rem;flex-wrap:wrap}
+@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.float{position:fixed;right:1rem;bottom:1rem;z-index:10;background:var(--cyan);color:var(--bg);font-weight:700;padding:.8rem 1.2rem;border-radius:9999px;box-shadow:0 10px 30px rgba(0,0,0,.4);font-size:.95rem}
+.float:hover{color:var(--bg)}
+.feat{display:grid;grid-template-columns:auto 1fr;gap:.35rem 1rem;align-items:start}
+.feat b{color:var(--fg)}
+footer{padding-top:1.5rem;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.85rem;color:var(--muted)}
+@media (max-width:600px){.tbl th,.tbl td{padding:.8rem .8rem}.bank{grid-template-columns:1fr auto}.bank dt{grid-column:1/-1;margin-top:.5rem}}
+</style>
+</head>
+<body>
+<a class="float" href="#accept" id="floatCta">Accept &amp; sign</a>
+<div class="wrap">
+
+  <header class="top">
+    <a class="brand" href="/">Muneez Ahmed</a>
+    <div class="meta">
+      <span>Ref: MA-PTA-0612</span>
+      <span>Issued: 6 December 2026</span>
+      <span>Valid until: 5 January 2027</span>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section>
+    <div class="pill">Proposal · Website Admin Panel &amp; Backend</div>
+    <h1>Property Talk with Anandhu</h1>
+    <p class="lead">A private admin panel to run the whole website yourself: property listings with floor plans and brochures, blogs, videos, leads and full analytics, with no developer needed for day-to-day changes.</p>
+    <div class="grid">
+      <div class="card sm">
+        <span class="label">Prepared for</span>
+        <span style="font-weight:600">Anandhu · Property Talk with Anandhu</span>
+        <span class="label"><a href="https://propertytalkwithanandhu.com" target="_blank" rel="noopener">propertytalkwithanandhu.com</a></span>
+      </div>
+      <div class="card sm">
+        <span class="label">Prepared by</span>
+        <span style="font-weight:600">Muneez Ahmed</span>
+        <span class="label">hello@muneezahmed.com · +971 58 638 8362</span>
+      </div>
+      <div class="card sm">
+        <span class="label">Your price · one time</span>
+        <span class="big cy">AED 1,500</span>
+        <span class="label"><span class="strike">AED 3,000</span> · 50% special discount</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Overview -->
+  <section>
+    <h2>What you can do yourself</h2>
+    <p class="sub">You log in at your own admin address with a username and password, from a laptop or phone. Every change you save goes live on the website straight away.</p>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>Area</th><th>What you manage</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight:600">Analytics</td><td style="color:var(--soft)">Visitors, countries, cities, traffic sources, top pages, Google searches, live visitors</td></tr>
+          <tr><td style="font-weight:600">Property listings</td><td style="color:var(--soft)">Add, edit, hide or delete projects with photos, floor plans, brochures, prices and videos</td></tr>
+          <tr><td style="font-weight:600">Blogs</td><td style="color:var(--soft)">Write, edit and publish articles with images and SEO settings</td></tr>
+          <tr><td style="font-weight:600">Videos and media</td><td style="color:var(--soft)">Upload or embed videos, reels and images anywhere on the site</td></tr>
+          <tr><td style="font-weight:600">Website content</td><td style="color:var(--soft)">Update text, banners, contact details and featured properties</td></tr>
+          <tr><td style="font-weight:600">Leads</td><td style="color:var(--soft)">See every enquiry, move it through stages, add notes and follow up on WhatsApp</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Modules -->
+  <section>
+    <h2>Scope of work</h2>
+    <div class="grid two">
+      <div class="card">
+        <span class="num">01 · ANALYTICS DASHBOARD</span>
+        <h3>See who visits and what they do</h3>
+        <ul class="list">
+          <li>Daily and monthly visitors, page views and time on site, up to 12 months</li>
+          <li>Live map of countries and cities, including who is on the site right now</li>
+          <li>Traffic sources: Google, Instagram, Facebook, WhatsApp, direct and campaigns</li>
+          <li>Most viewed properties, pages and articles</li>
+          <li>Google searches that bring visitors, with clicks and ranking positions</li>
+          <li>WhatsApp clicks, calls, emails and form enquiries, and where each came from</li>
+          <li>Visitor journeys, with bot traffic filtered out so the numbers show real people</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="num">02 · PROPERTY LISTINGS</span>
+        <h3>Add and update every project</h3>
+        <ul class="list">
+          <li>Project name, developer, community and map location</li>
+          <li>Type, bedrooms, size, starting price and payment plan</li>
+          <li>Status: off-plan, ready, sold out or coming soon</li>
+          <li>Photo gallery, floor plans (images or PDF) and brochure download</li>
+          <li>Brochure downloads can capture the visitor's details as a lead</li>
+          <li>Video tours, YouTube and Instagram videos, amenities and handover date</li>
+          <li>Drafts, featured listings and filters by area, type, price and status</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="num">03 · BLOGS, VIDEOS &amp; CONTENT</span>
+        <h3>Change the website yourself</h3>
+        <ul class="list">
+          <li>Write and publish market updates, area guides and investment tips</li>
+          <li>Schedule posts or save drafts</li>
+          <li>Add reels, YouTube videos and property tours anywhere</li>
+          <li>Edit home page banners, about section, testimonials and contact details</li>
+          <li>One media library for photos, floor plans and brochures</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="num">04 · LEAD MANAGEMENT</span>
+        <h3>Every enquiry in one place</h3>
+        <ul class="list">
+          <li>Stages: New, Contacted, Qualified, Viewing scheduled, Negotiation, Closed won or lost</li>
+          <li>Open WhatsApp or call the lead in one tap</li>
+          <li>Notes and follow-up reminders on each lead</li>
+          <li>Filter by stage, property, source or date</li>
+          <li>See which pages and campaigns bring the best leads</li>
+          <li>Export leads to Excel</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEO -->
+  <section>
+    <h2>SEO built in</h2>
+    <div class="grid two">
+      <div class="card">
+        <span class="num">EVERY PAGE, READY FOR GOOGLE</span>
+        <ul class="list">
+          <li>Clean web addresses, titles and descriptions for each property and blog, editable in the panel</li>
+          <li>Structured data (schema) for listings, articles, FAQs and Anandhu as a property advisor</li>
+          <li>Automatic sitemap updates and fast indexing on every new listing or blog</li>
+          <li>Fast loading on mobile and correct previews when shared on WhatsApp, Instagram and Facebook</li>
+          <li>Pages that AI search tools such as ChatGPT and Perplexity can read and cite</li>
+        </ul>
+      </div>
+      <div class="card" style="border-color:rgba(0,212,255,.35)">
+        <span class="num">COMPLIMENTARY</span>
+        <h3>"Best Property Advisor in Dubai" page</h3>
+        <p>A dedicated page written and optimised to rank for searches such as "best property advisor in Dubai" and "property consultant Dubai". It covers your expertise, the areas and developers you work with, client results, FAQs and a direct WhatsApp contact.</p>
+        <p class="note">Rankings depend on Google and competition, so no position can be guaranteed, but the page is built to compete for the top results.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Security -->
+  <section>
+    <h2>Security and ownership</h2>
+    <div class="card">
+      <ul class="list">
+        <li>Private login for Anandhu; the password is stored encrypted and the admin area is hidden from Google</li>
+        <li>Lead and visitor data kept in a secure database, handled in line with the UAE Personal Data Protection Law</li>
+        <li>Automatic backups of listings, blogs and leads</li>
+        <li>The website, its content and its data belong to Property Talk with Anandhu</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section>
+    <h2>Timeline · 1 week</h2>
+    <div class="timeline">
+      <div class="step"><b>Day 1 · Kick-off</b><p>Proposal signed, advance paid, and a short call to confirm property fields, lead stages and pages.</p></div>
+      <div class="step"><b>Day 2 – 5 · Build</b><p>Admin panel, analytics dashboard, listings, blogs, media library and lead manager; existing properties and pages moved into the new system.</p></div>
+      <div class="step"><b>Day 6 · SEO</b><p>Site-wide SEO setup and the complimentary "Best Property Advisor in Dubai" page.</p></div>
+      <div class="step" style="padding-bottom:0"><b>Day 7 · Training &amp; handover</b><p>A walkthrough session and a short how-to guide so you can manage everything yourself.</p></div>
+    </div>
+    <p class="note">The 1-week timeline starts once the advance is received and the property details, floor plans and brochures are shared.</p>
+  </section>
+
+  <!-- Investment -->
+  <section>
+    <div style="display:flex;align-items:center;gap:.75rem;flex-wrap:wrap">
+      <h2>Investment</h2>
+      <span class="tag">50% special discount</span>
+    </div>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>Item</th><th class="r">Price</th></tr></thead>
+        <tbody>
+          <tr><td>Complete backend and admin panel (regular price)</td><td class="r strike">AED 3,000</td></tr>
+          <tr><td>Special discount for Anandhu (50%)</td><td class="r">− AED 1,500</td></tr>
+          <tr class="total"><td>Total, one time</td><td class="r cy">AED 1,500</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="grid">
+      <div class="card sm">
+        <span class="label">On signing · 50% advance</span>
+        <span class="big cy">AED 750</span>
+        <span class="label">Starts the 1-week build</span>
+      </div>
+      <div class="card sm">
+        <span class="label">On handover · 50% balance</span>
+        <span class="big">AED 750</span>
+        <span class="label">After training and handover</span>
+      </div>
+      <div class="card sm">
+        <span class="label">Included</span>
+        <span style="font-weight:600">Everything in this proposal</span>
+        <span class="label">Analytics, listings, blogs, leads, SEO, complimentary page, content move, training</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Payment -->
+  <section>
+    <h2>Payment details</h2>
+    <div class="card">
+      <span class="num">BANK TRANSFER · UAE</span>
+      <dl class="bank" style="margin:0">
+        <dt>Account name</dt><dd>AHAMMED MUNEES</dd><button class="copy" data-copy="AHAMMED MUNEES">Copy</button>
+        <dt>IBAN</dt><dd>AE560260001015867735801</dd><button class="copy" data-copy="AE560260001015867735801">Copy</button>
+        <dt>Account number</dt><dd>1015867735801</dd><button class="copy" data-copy="1015867735801">Copy</button>
+        <dt>Currency</dt><dd>AED</dd><span></span>
+        <dt>SWIFT code</dt><dd>EBILAEAD</dd><button class="copy" data-copy="EBILAEAD">Copy</button>
+        <dt>Routing number</dt><dd>302620122</dd><button class="copy" data-copy="302620122">Copy</button>
+      </dl>
+      <p class="note" style="margin-top:.5rem">Please use reference <b style="color:var(--fg)">MA-PTA-0612</b> and send the transfer receipt on WhatsApp to +971 58 638 8362.</p>
+    </div>
+  </section>
+
+  <!-- Terms -->
+  <section>
+    <h2>Terms</h2>
+    <div class="card">
+      <ol class="terms">
+        <li><b>Scope.</b> The work covers everything described in this proposal. New features outside this scope are quoted separately before any work starts.</li>
+        <li><b>Payment.</b> The total of AED 1,500 is paid in two parts: AED 750 (50%) on signing and AED 750 (50%) on handover. Work starts once the advance is received.</li>
+        <li><b>Timeline.</b> Delivery takes 1 week from receipt of the advance and the content needed (property details, floor plans, brochures, logins). Delays in content or feedback move the delivery date by the same amount.</li>
+        <li><b>Ownership.</b> On full payment, the website, admin panel, content and data belong to Property Talk with Anandhu.</li>
+        <li><b>SEO results.</b> SEO is set up to best practice, including the complimentary "Best Property Advisor in Dubai" page. Google rankings depend on Google and on competition, so specific positions cannot be guaranteed.</li>
+        <li><b>Third-party services.</b> Any paid third-party service the client chooses to add later (for example paid email or domain renewals) is paid by the client directly.</li>
+        <li><b>Refunds.</b> The advance is non-refundable once work has started.</li>
+        <li><b>Confidentiality.</b> Both parties keep business information shared during this engagement confidential.</li>
+        <li><b>Governing law.</b> This agreement is governed by the laws of the United Arab Emirates and the Emirate of Dubai.</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Accept -->
+  <section id="accept">
+    <h2>Accept proposal</h2>
+    <p class="sub">Fill in your details, sign in the box below and press <b style="color:var(--fg)">Accept &amp; sign</b>. A signed contract (PDF) will be created for you to send to us on WhatsApp.</p>
+
+    <form class="sign" id="signForm" novalidate>
+      <div class="grid">
+        <label class="f">Full name *<input type="text" name="name" autocomplete="name" required></label>
+        <label class="f">Designation<input type="text" name="designation" placeholder="e.g. Founder"></label>
+      </div>
+      <div class="grid">
+        <label class="f">Company *<input type="text" name="company" value="Property Talk with Anandhu" required></label>
+        <label class="f">Email<input type="email" name="email" autocomplete="email"></label>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:.4rem">
+        <div style="display:flex;justify-content:space-between;align-items:center;font-size:.85rem;color:var(--muted)">
+          <span>Signature * <span style="color:var(--dim)">(draw with your finger or mouse)</span></span>
+          <button type="button" id="clearSig" style="background:none;border:0;color:var(--cyan);font-size:.85rem;cursor:pointer;padding:0">Clear</button>
+        </div>
+        <canvas id="sig"></canvas>
+      </div>
+      <label class="agree">
+        <input type="checkbox" name="agree">
+        <span>I accept this proposal and the terms above for the complete website backend and admin panel at AED 1,500 (50% off the regular AED 3,000), paid as AED 750 on signing and AED 750 on handover.</span>
+      </label>
+      <p class="err" id="err"></p>
+      <button type="submit" class="btn primary" style="align-self:flex-start">Accept &amp; sign</button>
+    </form>
+
+    <div class="done" id="done">
+      <div class="check">✓</div>
+      <h3 style="font-size:1.35rem;font-weight:700" id="thanks">Thank you. Proposal accepted.</h3>
+      <p style="color:var(--soft);line-height:1.6;max-width:640px">Your signed contract is ready. Please send it to us on WhatsApp, together with the transfer receipt for the advance of <b style="color:var(--fg)">AED 750</b>. The 1-week build starts as soon as payment is received.</p>
+      <div class="actions">
+        <button type="button" class="btn wa" id="shareWa">Send contract on WhatsApp</button>
+        <button type="button" class="btn ghost" id="dlPdf">Download signed PDF</button>
+      </div>
+      <p class="note" id="waHint">On a phone, the WhatsApp button attaches the PDF for you. On a computer, the PDF downloads first. Attach it in the WhatsApp chat that opens.</p>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 Muneez Ahmed</span>
+    <a href="/">muneezahmed.com</a>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var REF = 'MA-PTA-0612';
+  var WA = '971586388362';
+  var signed = null, pdfBlob = null;
+
+  // copy buttons
+  document.querySelectorAll('.copy').forEach(function(b){
+    b.addEventListener('click', function(){
+      var t = b.getAttribute('data-copy');
+      (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(function(){
+        b.textContent = 'Copied'; setTimeout(function(){ b.textContent = 'Copy'; }, 1500);
+      }).catch(function(){ window.prompt('Copy:', t); });
+    });
+  });
+
+  // floating CTA hides when the accept section is visible
+  var fc = document.getElementById('floatCta');
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function(e){ fc.style.display = e[0].isIntersecting ? 'none' : ''; }).observe(document.getElementById('accept'));
+  }
+
+  // signature pad
+  var cv = document.getElementById('sig'), ctx = cv.getContext('2d'), drawing = false, hasInk = false, last = null;
+  function sizeCanvas(){
+    var r = cv.getBoundingClientRect(), dpr = window.devicePixelRatio || 1;
+    var img = hasInk ? cv.toDataURL() : null;
+    cv.width = r.width * dpr; cv.height = r.height * dpr;
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+    ctx.lineWidth = 2.2; ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.strokeStyle = '#111';
+    if (img) { var i = new Image(); i.onload = function(){ ctx.drawImage(i,0,0,r.width,r.height); }; i.src = img; }
+  }
+  sizeCanvas(); window.addEventListener('resize', sizeCanvas);
+  function pos(e){ var r = cv.getBoundingClientRect(); return { x:e.clientX - r.left, y:e.clientY - r.top }; }
+  cv.addEventListener('pointerdown', function(e){ drawing = true; last = pos(e); cv.setPointerCapture(e.pointerId); ctx.beginPath(); ctx.arc(last.x,last.y,1,0,Math.PI*2); ctx.fillStyle='#111'; ctx.fill(); hasInk = true; });
+  cv.addEventListener('pointermove', function(e){ if(!drawing) return; var p = pos(e); ctx.beginPath(); ctx.moveTo(last.x,last.y); ctx.lineTo(p.x,p.y); ctx.stroke(); last = p; hasInk = true; });
+  ['pointerup','pointercancel','pointerleave'].forEach(function(ev){ cv.addEventListener(ev, function(){ drawing = false; }); });
+  document.getElementById('clearSig').addEventListener('click', function(){ ctx.clearRect(0,0,cv.width,cv.height); hasInk = false; });
+
+  // jsPDF loader
+  function loadPdf(){
+    return new Promise(function(res, rej){
+      if (window.jspdf) return res(window.jspdf.jsPDF);
+      var s = document.createElement('script');
+      s.src = 'https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js';
+      s.onload = function(){ res(window.jspdf.jsPDF); }; s.onerror = rej;
+      document.head.appendChild(s);
+    });
+  }
+  loadPdf().catch(function(){}); // preload
+
+  function fmtDate(d){
+    return d.toLocaleString('en-GB', { timeZone:'Asia/Dubai', day:'numeric', month:'long', year:'numeric', hour:'2-digit', minute:'2-digit' }) + ' (Dubai time)';
+  }
+
+  function buildPdf(a){
+    return loadPdf().then(function(jsPDF){
+      var d = new jsPDF({ unit:'pt', format:'a4' });
+      var W = d.internal.pageSize.getWidth(), H = d.internal.pageSize.getHeight(), M = 50, CW = W - M*2, y = 0;
+      var CY = [0,150,190], FG = [20,20,20], MU = [100,100,100], LN = [215,215,215];
+      function font(sz, st){ d.setFont('helvetica', st || 'normal'); d.setFontSize(sz); }
+      function ink(c){ d.setTextColor(c[0],c[1],c[2]); }
+      function head(){
+        font(12,'bold'); ink(FG); d.text('Muneez Ahmed', M, 46);
+        font(8.5); ink(MU); d.text('Ref: ' + REF + '   ·   Issued: 6 December 2026', W - M, 46, { align:'right' });
+        d.setDrawColor(LN[0],LN[1],LN[2]); d.setLineWidth(.7); d.line(M, 58, W - M, 58);
+        font(8); ink(MU); d.text('muneezahmed.com  ·  hello@muneezahmed.com  ·  +971 58 638 8362', M, H - 28);
+        d.text('Page ' + d.internal.getNumberOfPages(), W - M, H - 28, { align:'right' });
+        y = 86;
+      }
+      function need(h){ if (y + h > H - 50) { d.addPage(); head(); } }
+      function h2(t){ need(40); y += 8; font(13,'bold'); ink(CY); d.text(t.toUpperCase(), M, y); y += 16; }
+      function para(t, sz, st, col){ font(sz || 10, st); ink(col || FG); var l = d.splitTextToSize(t, CW); l.forEach(function(line){ need(15); d.text(line, M, y); y += (sz||10) * 1.45; }); y += 4; }
+      function bullet(t){ font(10); ink(FG); var l = d.splitTextToSize(t, CW - 16); need(15); d.setFillColor(CY[0],CY[1],CY[2]); d.circle(M + 4, y - 3.3, 1.8, 'F'); l.forEach(function(line){ need(15); d.text(line, M + 14, y); y += 14.5; }); y += 2; }
+      function row(k, v, bold){ need(18); font(10); ink(MU); d.text(k, M, y); font(10, bold ? 'bold' : 'normal'); ink(FG); d.text(v, W - M, y, { align:'right' }); y += 6; d.setDrawColor(LN[0],LN[1],LN[2]); d.line(M, y, W - M, y); y += 13; }
+
+      head();
+      font(9,'bold'); ink(CY); d.text('SERVICE AGREEMENT  ·  WEBSITE ADMIN PANEL & BACKEND', M, y); y += 26;
+      font(24,'bold'); ink(FG); d.text('Property Talk with Anandhu', M, y); y += 20;
+      para('A complete backend and admin panel for propertytalkwithanandhu.com: analytics, property listings, blogs, videos, website content, lead management and SEO, managed by the client.', 10.5, 'normal', MU);
+      y += 4;
+      h2('Parties');
+      row('Client', a.company);
+      row('Signed by', a.name + (a.designation ? ', ' + a.designation : ''));
+      if (a.email) row('Client email', a.email);
+      row('Service provider', 'Muneez Ahmed (AHAMMED MUNEES), Dubai, UAE');
+
+      h2('Scope of work');
+      [
+        'Analytics dashboard: visitors, countries and cities, traffic sources, top pages, Google search keywords, enquiry tracking, visitor journeys and bot filtering.',
+        'Property listings manager: projects with developer, location, type, size, price, payment plan, status, photo gallery, floor plans, brochure download, videos and amenities.',
+        'Blogs, videos and website content: publish and schedule articles, add videos anywhere, edit banners, about section, testimonials and contact details, one media library.',
+        'Lead management: every enquiry in one list, stages from New to Closed, one-tap WhatsApp and call, notes, reminders, filters and Excel export.',
+        'SEO built in: editable titles and descriptions, structured data, automatic sitemaps, fast mobile pages and correct sharing previews.',
+        'Complimentary page built to rank for "best property advisor in Dubai" (rankings cannot be guaranteed).',
+        'Moving existing properties and pages into the new system, training session and a short how-to guide.'
+      ].forEach(bullet);
+
+      h2('Investment');
+      row('Complete backend and admin panel (regular price)', 'AED 3,000');
+      row('Special discount (50%)', '- AED 1,500');
+      row('Total, one time', 'AED 1,500', true);
+      row('Advance on signing (50%)', 'AED 750', true);
+      row('Balance on handover (50%)', 'AED 750', true);
+      para('Delivery: 1 week from receipt of the advance and the content needed.', 9.5, 'normal', MU);
+
+      h2('Payment details');
+      row('Account name', 'AHAMMED MUNEES');
+      row('IBAN', 'AE560260001015867735801');
+      row('Account number', '1015867735801');
+      row('Currency', 'AED');
+      row('SWIFT code', 'EBILAEAD');
+      row('Routing number', '302620122');
+      para('Reference: ' + REF + '.', 9.5, 'normal', MU);
+
+      h2('Terms');
+      [
+        '1. Scope: the work covers everything described in this proposal. New features outside this scope are quoted separately before any work starts.',
+        '2. Payment: AED 1,500 in total, paid as AED 750 (50%) on signing and AED 750 (50%) on handover. Work starts once the advance is received.',
+        '3. Timeline: delivery takes 1 week from receipt of the advance and the content needed. Delays in content or feedback move the delivery date by the same amount.',
+        '4. Ownership: on full payment, the website, admin panel, content and data belong to Property Talk with Anandhu.',
+        '5. SEO results: SEO is set up to best practice; Google rankings depend on Google and competition, so specific positions cannot be guaranteed.',
+        '6. Third-party services: any paid third-party service the client chooses to add later is paid by the client directly.',
+        '7. Refunds: the advance is non-refundable once work has started.',
+        '8. Confidentiality: both parties keep business information shared during this engagement confidential.',
+        '9. Governing law: the laws of the United Arab Emirates and the Emirate of Dubai.'
+      ].forEach(function(t){ para(t, 9.5); });
+
+      h2('Acceptance');
+      para('I accept this proposal and the terms above on behalf of ' + a.company + ', for the complete website backend and admin panel at AED 1,500 (50% off the regular AED 3,000), paid as AED 750 on signing and AED 750 on handover.', 10);
+      need(150);
+      var sw = 220, sh = 80;
+      d.setDrawColor(LN[0],LN[1],LN[2]); d.roundedRect(M, y, sw, sh, 6, 6, 'S');
+      d.addImage(a.sig, 'PNG', M + 6, y + 4, sw - 12, sh - 8);
+      var ix = M + sw + 24;
+      font(9); ink(MU); d.text('Signed by', ix, y + 14); font(11,'bold'); ink(FG); d.text(a.name, ix, y + 30);
+      font(9); ink(MU); if (a.designation) d.text(a.designation + ', ' + a.company, ix, y + 44); else d.text(a.company, ix, y + 44);
+      d.text('Date: ' + a.when, ix, y + 58);
+      d.text('Reference: ' + REF, ix, y + 72);
+      y += sh + 14;
+      font(8); ink(MU); d.text('Signed electronically at muneezahmed.com/proposal/property-talk-with-anandhu', M, y);
+      return d.output('blob');
+    });
+  }
+
+  var form = document.getElementById('signForm'), err = document.getElementById('err');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var f = form.elements;
+    var name = f.name.value.trim(), company = f.company.value.trim();
+    if (!name) { err.textContent = 'Please enter your full name.'; return; }
+    if (!company) { err.textContent = 'Please enter the company name.'; return; }
+    if (!hasInk) { err.textContent = 'Please draw your signature in the box.'; return; }
+    if (!f.agree.checked) { err.textContent = 'Please tick the box to accept the proposal.'; return; }
+    err.textContent = '';
+    var btn = form.querySelector('button[type=submit]'); btn.disabled = true; btn.textContent = 'Preparing contract…';
+    // signature on white background
+    var tmp = document.createElement('canvas'); tmp.width = cv.width; tmp.height = cv.height;
+    var tc = tmp.getContext('2d'); tc.fillStyle = '#fff'; tc.fillRect(0,0,tmp.width,tmp.height); tc.drawImage(cv,0,0);
+    signed = { name:name, designation:f.designation.value.trim(), company:company, email:f.email.value.trim(), sig:tmp.toDataURL('image/png'), when:fmtDate(new Date()) };
+    buildPdf(signed).then(function(blob){
+      pdfBlob = blob;
+      form.style.display = 'none';
+      document.getElementById('thanks').textContent = 'Thank you, ' + name.split(' ')[0] + '. Proposal accepted.';
+      document.getElementById('done').classList.add('show');
+      document.getElementById('done').scrollIntoView({ behavior:'smooth', block:'center' });
+    }).catch(function(){
+      btn.disabled = false; btn.textContent = 'Accept & sign';
+      err.textContent = 'Could not create the PDF. Please check your internet connection and try again.';
+    });
+  });
+
+  function fileName(){ return 'Signed-Contract-' + REF + '-Property-Talk-with-Anandhu.pdf'; }
+  function download(){
+    var u = URL.createObjectURL(pdfBlob), a = document.createElement('a');
+    a.href = u; a.download = fileName(); document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function(){ URL.revokeObjectURL(u); }, 4000);
+  }
+  function waText(){
+    return 'Hi Muneez, I have signed the website admin panel proposal (' + REF + ') for ' + signed.company + '.\n' +
+      'Signed by: ' + signed.name + (signed.designation ? ', ' + signed.designation : '') + '\n' +
+      'Date: ' + signed.when + '\n' +
+      'Signed contract PDF attached. I will share the transfer receipt for the advance (AED 750).';
+  }
+  document.getElementById('dlPdf').addEventListener('click', function(){ if (pdfBlob) download(); });
+  document.getElementById('shareWa').addEventListener('click', function(){
+    if (!pdfBlob) return;
+    var file = null;
+    try { file = new File([pdfBlob], fileName(), { type:'application/pdf' }); } catch(e) {}
+    var mobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+    if (mobile && file && navigator.canShare && navigator.canShare({ files:[file] })) {
+      navigator.share({ files:[file], text:waText(), title:'Signed contract ' + REF }).catch(function(){});
+      return;
+    }
+    download();
+    setTimeout(function(){ window.open('https://wa.me/' + WA + '?text=' + encodeURIComponent(waText()), '_blank'); }, 400);
+  });
+})();
+</script>
+</body>
+</html>
