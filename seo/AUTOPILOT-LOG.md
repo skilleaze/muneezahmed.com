@@ -3,10 +3,12 @@
 Newest entries at the top of "Runs". Three lines per run. Never write passwords, keys or customer details here.
 
 ## Needs Muneez
-- 2026-12-26 · **Star rating in home page data:** the home page schema says 4.9 stars from 100 reviews (aggregateRating). The rules allow this only if real customers gave those ratings somewhere we can show. Reply "keep" (and where the reviews are) or "remove".
 - 2026-12-26 · **UAE city pages:** your commit "pudh new pages" (14 Nov) deleted 32 pages for Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah and Al Ain (hubs + 7 of 8 services; only ai-consulting is left). Links on /other-pages and on the 5 ai-consulting pages still point to them. The dead addresses were removed from the sitemaps. Decide: restore the 32 pages from git, or remove the links. Listed in `_seo/known-broken.txt`.
 - 2026-12-26 · **Listings:** approve the list and text below (one yes covers the list). Google Business Profile only if you meet clients in person in Dubai: confirm that and the real address.
 - 2026-12-26 · **Questions from setup:** (1) keep the old /country/city/service addresses (advice: keep) or move them? (2) which case studies may be named in new content?
+
+## Settled
+- 2026-12-26 · The 4.9-star / 100-review rating in the home page data is real (Muneez confirmed on 2026-11-25 when the SEO work started). Keep it; do not ask again.
 
 ## Needs browser
 Muneez signs in, then a run does the rest (about once a week, when he is at the computer).
