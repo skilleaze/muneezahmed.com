@@ -3,6 +3,7 @@
 Newest entries at the top of "Runs". Three lines per run. Never write passwords, keys or customer details here.
 
 ## Needs Muneez
+- 2026-12-26 · **Star rating in home page data:** the home page schema says 4.9 stars from 100 reviews (aggregateRating). The rules allow this only if real customers gave those ratings somewhere we can show. Reply "keep" (and where the reviews are) or "remove".
 - 2026-12-26 · **UAE city pages:** your commit "pudh new pages" (14 Nov) deleted 32 pages for Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah and Al Ain (hubs + 7 of 8 services; only ai-consulting is left). Links on /other-pages and on the 5 ai-consulting pages still point to them. The dead addresses were removed from the sitemaps. Decide: restore the 32 pages from git, or remove the links. Listed in `_seo/known-broken.txt`.
 - 2026-12-26 · **Listings:** approve the list and text below (one yes covers the list). Google Business Profile only if you meet clients in person in Dubai: confirm that and the real address.
 - 2026-12-26 · **Questions from setup:** (1) keep the old /country/city/service addresses (advice: keep) or move them? (2) which case studies may be named in new content?
@@ -21,7 +22,7 @@ Muneez signs in, then a run does the rest (about once a week, when he is at the 
 | Bing Places | – | only after Google profile | 2026-12-26 |
 | Apple Business Connect | – | only after Google profile | 2026-12-26 |
 | Crunchbase person page | – | not found; prepared, waiting for yes | 2026-12-26 |
-| Clutch (freelancer/agency profile) | – | not found; check free + accepts individual consultants before use | 2026-12-26 |
+| Clutch (freelancer/agency profile) | – | free, but Clutch asks for verifiable full-time employees and leans to agencies (Brandeeze words): advise skip for this personal site | 2026-12-26 |
 | LinkedIn Services page | – | check on profile; prepared, waiting for yes | 2026-12-26 |
 
 ### Listing text (same everywhere)
@@ -52,6 +53,9 @@ Muneez signs in, then a run does the rest (about once a week, when he is at the 
 - Posteeze business "Muneez Ahmed" already runs: LinkedIn, Instagram, TikTok daily at 09:30 Dubai, queue filled to 2027-01-14 (checked 2026-12-26, no phone numbers in queued posts). Facebook "Market with eez", YouTube and Threads (liveeze.co, looks like the wrong account) are connected but rarely used. Do not make a second autopilot. Sunday job: check the queue still reaches 7 days ahead; if it runs short, plan the next week and show it to Muneez before scheduling.
 
 ## Runs
+- 2026-12-26 Sat (AI search) · Facts check: home page described STRATTIQ as "SAFe training and certification", which contradicts strattiq.com and section 8. Fixed the crawler text and page data on / and the line in /llms.txt (STRATTIQ = AI consultancy in Dubai). 2 files.
+- 2026-12-26 Sat (AI search) · Checks 0 errors (30 known warnings); home page renders with no script errors at 390 px and 1366 px. Listing follow-up: Clutch is free but needs full-time staff, so marked skip. Noted 1,771 old city pages still spell it "StrattIQ" (generator text, low priority).
+- 2026-12-26 Sat (AI search) · Needs Muneez: the 4.9-star / 100-review rating in home page data (keep with proof, or remove).
 - 2026-12-26 setup · Applied muneez-seo-ready.patch (commit 5000f32) and setup commit 9b6f333: 4 First guides, 20 home-city pages + 5 hubs, /about, robots (Claude-User, Googlebot), sitemaps cleaned of 40 dead URLs, analytics on guides, _seo/check.py.
 - 2026-12-26 setup · Checks 0 errors; live pages 200; /seo and /_seo not served; IndexNow 200 for 34 URLs. Same-service city pages at most 64% alike.
 - 2026-12-26 setup · Blocked: Search Console and Bing (not signed in). Scheduled task "Muneez Ahmed SEO autopilot" created for 07:56 Asia/Dubai.
