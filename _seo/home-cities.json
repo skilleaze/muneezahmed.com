@@ -1,0 +1,115 @@
+{
+  "_note": "Home cities for /city/keyword pages. Only add a city here with true, sourced facts. 'open': true means its pages are live. Opened by the Monday growth test, at most 8 cities a week.",
+  "cities": {
+    "puttur": {
+      "name": "Puttur",
+      "open": true,
+      "opened": "2026-12-26",
+      "region": "Dakshina Kannada, Karnataka",
+      "source": "https://en.wikipedia.org/wiki/Puttur,_Karnataka",
+      "known": "Puttur is a market town in Dakshina Kannada, about 50 km inland from Mangalore. It is best known for the areca nut and cocoa trade, the Mahalingeshwara Temple and its annual jatre, and the CAMPCO chocolate factory.",
+      "languages": "Tulu, Kannada, Beary and Konkani are all spoken, and many customers also read English and Malayalam.",
+      "business": "Areca and cocoa traders, jewellers, textile and electronics shops, clinics and hospitals, colleges and coaching centres, and builders.",
+      "needs": [
+        "Most customers search on mobile and ask questions on WhatsApp before they visit the shop.",
+        "Many families have someone working in the Gulf, so an offer often needs to reach a buyer in Dubai or Doha as well as a parent in Puttur.",
+        "Local search is thin, so a well-kept Google Business Profile and a clear website still stand out."
+      ],
+      "angle": "In a trading town people buy from someone they trust. Marketing here has to look like the shop owner, speak Kannada or Tulu where it matters and make it easy to call or visit.",
+      "kw": {
+        "digital-marketing-consultant": "A Puttur jeweller or textile shop gets most of its sales around weddings and festivals, so budgets should rise before those dates and fall after, instead of running flat all year.",
+        "seo-consultant": "Searches like a clinic, coaching centre or showroom 'in Puttur' are few but very ready to buy, so ranking for them pays back faster than chasing big national terms.",
+        "ai-consultant": "Areca and cocoa traders deal with daily price changes and many small suppliers. AI can read the day's slips and prepare a clean summary instead of someone typing it up at night.",
+        "automation-consultant": "Shops in Puttur often take orders by phone, WhatsApp and walk-in at the same time. One shared order list stops the same customer being called twice or forgotten."
+      }
+    },
+    "udupi": {
+      "name": "Udupi",
+      "open": true,
+      "opened": "2026-12-26",
+      "region": "Udupi district, Karnataka",
+      "source": "https://en.wikipedia.org/wiki/Udupi",
+      "known": "Udupi is a coastal temple town known for the Sri Krishna Matha, for the vegetarian Udupi cuisine served in restaurants across India, and for Malpe beach and fishing harbour. The university town of Manipal, with its large hospital and medical colleges, is a few kilometres away.",
+      "languages": "Tulu, Kannada and Konkani are the main local languages. Students and visitors in Manipal mostly use English.",
+      "business": "Hotels and restaurants, temple and beach tourism, hospitals and clinics, education, fisheries and seafood export, and retail.",
+      "needs": [
+        "Pilgrims and tourists plan their trip on Google Maps, so hotels and restaurants win or lose on reviews and photos.",
+        "Manipal brings students and patients from across India and abroad, who search in English and compare options online.",
+        "Seasonal peaks around festivals and holidays mean ads must start and stop at the right time."
+      ],
+      "angle": "Udupi sells to two groups at once: locals who know every name, and visitors who know nothing. A good plan speaks to both without mixing them up.",
+      "kw": {
+        "digital-marketing-consultant": "A hotel near the Krishna Matha or Malpe beach needs bookings in the weeks before festivals and long weekends. Ads that start too late only catch people who have already booked elsewhere.",
+        "seo-consultant": "Restaurants and stays in Udupi and Manipal live on Google Maps. Real photos, correct timings and replies to every review often move a listing faster than any website change.",
+        "ai-consultant": "Clinics near Manipal answer the same questions about timings, doctors and costs many times a day. An assistant can handle the routine ones and pass the medical ones to staff.",
+        "automation-consultant": "Hotels and tour operators in Udupi juggle calls, OTA bookings and WhatsApp. Connecting them to one calendar avoids double bookings in peak season."
+      }
+    },
+    "kasaragod": {
+      "name": "Kasaragod",
+      "open": true,
+      "opened": "2026-12-26",
+      "region": "Kasaragod district, Kerala",
+      "source": "https://en.wikipedia.org/wiki/Kasaragod",
+      "known": "Kasaragod is the northernmost district of Kerala, on the border with Karnataka. It is known for Bekal Fort and its beaches, and as the land of seven languages. The Central University of Kerala is at Periye in the district.",
+      "languages": "Malayalam, Tulu, Kannada, Beary, Konkani, Marathi and Urdu are all spoken here, so one message rarely fits every customer.",
+      "business": "Textile and gold shops, traders, builders, hospitals, tourism around Bekal, and businesses started by families with Gulf income.",
+      "needs": [
+        "A large share of families have members working in the UAE and other Gulf countries, so many buying decisions are made from abroad.",
+        "Customers move easily between Mangalore and Kasaragod, so a business competes with both cities.",
+        "Mixed languages mean ads and pages need the right language for each group, not a single translation."
+      ],
+      "angle": "Kasaragod businesses often have their best customers in Dubai. That makes it one of the few small towns where a Dubai-based consultant is an advantage, not a distance.",
+      "kw": {
+        "digital-marketing-consultant": "A builder or gold shop in Kasaragod may sell as much to families in the UAE as to buyers at home, so the same campaign often runs in Malayalam for Kerala and in English for the Gulf.",
+        "seo-consultant": "Because customers here search in several languages, a page in Malayalam and another in Kannada can each win searches that a single English page would miss.",
+        "ai-consultant": "With seven languages spoken, an AI assistant that can reply in the customer's own language is more useful in Kasaragod than almost anywhere else.",
+        "automation-consultant": "When the owner or investor lives in Dubai, a live dashboard of sales and stock in Kasaragod saves hours of calls and spreadsheets sent by WhatsApp."
+      }
+    },
+    "kannur": {
+      "name": "Kannur",
+      "open": true,
+      "opened": "2026-12-26",
+      "region": "Kannur district, Kerala",
+      "source": "https://en.wikipedia.org/wiki/Kannur",
+      "known": "Kannur is a city on the north Kerala coast, known as the land of looms and lores for its handloom industry and its Theyyam ritual art. It has St. Angelo Fort, the Muzhappilangad drive-in beach and Kannur International Airport, which opened in 2018.",
+      "languages": "Malayalam is the main language. English is common in business and education.",
+      "business": "Handloom and textile makers, hospitals, colleges, retail, tourism and homestays, and firms run by returning Gulf workers.",
+      "needs": [
+        "The airport links Kannur straight to Gulf cities, so families and investors abroad are a real audience.",
+        "Handloom and craft makers can sell online across India and abroad if their products are easy to find and buy.",
+        "Tourism around Theyyam season and the beaches needs content that is ready before the season starts."
+      ],
+      "angle": "Kannur has products and stories that travel well. The work is usually to get them in front of buyers outside the district, in India and in the Gulf.",
+      "kw": {
+        "digital-marketing-consultant": "Kannur handloom brands can reach buyers across India and abroad. Short videos of the weaving process often sell better than plain product photos.",
+        "seo-consultant": "Homestays and tour hosts in Kannur compete for people searching for Theyyam dates and beach stays. Pages that answer those questions clearly can pull in visitors before they book elsewhere.",
+        "ai-consultant": "Textile makers in Kannur keep many designs, colours and sizes. AI can write consistent product descriptions and answer stock questions on WhatsApp.",
+        "automation-consultant": "With direct flights to the Gulf from Kannur airport, many businesses have partners abroad. Automated weekly reports keep everyone on the same numbers without long calls."
+      }
+    },
+    "calicut": {
+      "name": "Calicut",
+      "open": true,
+      "opened": "2026-12-26",
+      "region": "Kozhikode district, Kerala",
+      "source": "https://en.wikipedia.org/wiki/Kozhikode",
+      "known": "Calicut (Kozhikode) is the largest city in the Malabar region of Kerala and an old spice trade port. Vasco da Gama landed at nearby Kappad in 1498. It is known for Kozhikode halwa and Malabar biryani, and in 2023 UNESCO named it a City of Literature. IIM Kozhikode and NIT Calicut are here.",
+      "languages": "Malayalam is the main language, with English widely used in business.",
+      "business": "Wholesale and retail trade, restaurants and food brands, hospitals, education, IT firms at the Government CyberPark, and real estate funded by Gulf earnings.",
+      "needs": [
+        "Calicut has strong ties with the Gulf, so many shoppers, investors and patients are in the UAE, Saudi Arabia or Qatar.",
+        "Food and retail brands compete hard on Instagram and Google Maps.",
+        "Growing IT and education sectors mean more businesses that need proper tracking, CRM and automation, not only ads."
+      ],
+      "angle": "Calicut is a trading city that has always looked out to the sea. Its businesses are ready for growth systems that work across Kerala and the Gulf.",
+      "kw": {
+        "digital-marketing-consultant": "Calicut food brands and restaurants compete hard on Instagram. Steady short videos and well-timed offers around Onam, Ramadan and Christmas usually beat one big campaign.",
+        "seo-consultant": "With IIM, NIT and a growing CyberPark, Calicut has more B2B and education searches than most Kerala cities. Those need detailed service pages, not only a Maps listing.",
+        "ai-consultant": "Hospitals and colleges in Calicut handle large numbers of enquiries in Malayalam and English. An assistant can sort them and route each one to the right person.",
+        "automation-consultant": "Wholesale traders in Calicut often run on paper and spreadsheets. A simple CRM and stock system is usually the first step before any advertising."
+      }
+    }
+  }
+}

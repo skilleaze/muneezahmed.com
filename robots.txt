@@ -32,6 +32,14 @@ User-agent: Claude-SearchBot
 Allow: /
 Disallow: /admin
 
+User-agent: Claude-User
+Allow: /
+Disallow: /admin
+
+User-agent: Googlebot
+Allow: /
+Disallow: /admin
+
 User-agent: Google-Extended
 Allow: /
 
@@ -44,3 +52,4 @@ Disallow: /admin
 
 Sitemap: https://www.muneezahmed.com/sitemap-index.xml
 Sitemap: https://www.muneezahmed.com/sitemap-guides.xml
+Sitemap: https://www.muneezahmed.com/sitemap-home-cities.xml

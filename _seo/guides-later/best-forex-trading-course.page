@@ -14,6 +14,10 @@
 <meta property="og:description" content="Search for a forex course and you will meet fast cars and profit screenshots.">
 <meta property="og:url" content="https://www.muneezahmed.com/guides/best-forex-trading-course">
 
+<link rel="icon" href="/favicon.png" type="image/png" sizes="64x64">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1FSNC44H0K"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-1FSNC44H0K');</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
 <style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
@@ -42,7 +46,7 @@ details{border-top:1px solid #E2E5EA}details:last-child{border-bottom:1px solid 
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Best forex trading course: a clear guide", "description": "Search for a forex course and you will meet fast cars and profit screenshots.", "mainEntityOfPage": "https://www.muneezahmed.com/guides/best-forex-trading-course", "datePublished": "2026-12-25", "author": {"@type": "Person", "name": "Muneez Ahmed", "url": "https://www.muneezahmed.com/"}, "publisher": {"@type": "Organization", "name": "Muneez Ahmed", "url": "https://www.muneezahmed.com/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.muneezahmed.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://www.muneezahmed.com/guides"}, {"@type": "ListItem", "position": 3, "name": "Best forex trading course", "item": "https://www.muneezahmed.com/guides/best-forex-trading-course"}]}]}</script>
 </head>
 <body>
-<header class="cp-head"><div class="cp-w"><a class="cp-logo" href="/" aria-label="Muneez Ahmed home">Muneez Ahmed</a><nav aria-label="Main"><a href="/">Home</a><a href="/guides">Guides</a></nav><a class="cp-btn cp-small" href="/">Book a strategy call</a></div></header>
+<header class="cp-head"><div class="cp-w"><a class="cp-logo" href="/" aria-label="Muneez Ahmed home">Muneez Ahmed</a><nav aria-label="Main"><a href="/">Home</a><a href="/services">Services</a><a href="/guides">Guides</a><a href="/about">About</a></nav><a class="cp-btn cp-small" href="/#contact">Book a strategy call</a></div></header>
 <main><article>
 <section class="cp-hero"><div class="cp-w"><p class="cp-crumbs"><a href="/">Home</a> / <a href="/guides">Guides</a> / Best forex trading course</p><h1>Best forex trading course: a clear guide</h1><p class="cp-lead">Search for a forex course and you will meet fast cars and profit screenshots. Real education looks much less exciting, and it starts with how people lose money.</p></div></section>
 <section class="cp-sec"><div class="cp-w gd">
@@ -54,5 +58,6 @@ details{border-top:1px solid #E2E5EA}details:last-child{border-bottom:1px solid 
 <h2>More guides</h2><ul class="cp-links"><li><a href="/guides/best-ai-consultancy-in-dubai">Best AI consultancy in Dubai: questions to ask</a></li><li><a href="/guides/best-digital-marketing-agency-in-mangalore">Best digital marketing agency in Mangalore: how to choose</a></li><li><a href="/guides/best-ai-social-media-manager">Best AI social media manager: questions to ask</a></li><li><a href="/guides/best-whatsapp-chatbot-for-business">Best WhatsApp chatbot for business: what matters</a></li></ul>
 </div></section></article></main>
 <footer class="cp-foot"><div class="cp-w"><p>Muneez Ahmed. AI and growth consultant, Dubai. hello@muneezahmed.com</p><p><a href="/">Home</a> <a href="/guides">Guides</a></p></div></footer>
+<script src="/ma-track.js" defer></script>
 </body>
 </html>
