@@ -3,9 +3,55 @@
 Newest entries at the top of "Runs". Three lines per run. Never write passwords, keys or customer details here.
 
 ## Needs Muneez
-- (filled in at setup)
+- 2026-12-26 · **UAE city pages:** your commit "pudh new pages" (14 Nov) deleted 32 pages for Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah and Al Ain (hubs + 7 of 8 services; only ai-consulting is left). Links on /other-pages and on the 5 ai-consulting pages still point to them. The dead addresses were removed from the sitemaps. Decide: restore the 32 pages from git, or remove the links. Listed in `_seo/known-broken.txt`.
+- 2026-12-26 · **Listings:** approve the list and text below (one yes covers the list). Google Business Profile only if you meet clients in person in Dubai: confirm that and the real address.
+- 2026-12-26 · **Questions from setup:** (1) keep the old /country/city/service addresses (advice: keep) or move them? (2) which case studies may be named in new content?
 
 ## Needs browser
-- (filled in at setup)
+Muneez signs in, then a run does the rest (about once a week, when he is at the computer).
+- Search Console: in Chrome "Browser 8a32 (macOS)" only sketcheaze@gmail.com is signed in, which has no access to muneezahmed.com. Sign in with the Google account that owns the domain property `sc-domain:muneezahmed.com` (the service account skilleaze-gsc@skilleaze-cv-builder.iam.gserviceaccount.com already reads it). Then: submit sitemap-index.xml, sitemap-guides.xml, sitemap-home-cities.xml; inspect the home page; request indexing for /about, /guides, /dubai/ai-consultant, /dubai/digital-marketing-consultant, /calicut/ai-consultant.
+- Bing Webmaster Tools: not signed in. Sign in (Microsoft or the same Google account), use Import from Google Search Console, check the sitemaps came across. IndexNow already works (key file at the site root; 34 URLs sent 2026-12-26, HTTP 200).
+
+## Listings
+| Site | Address | Status | Last checked |
+|---|---|---|---|
+| LinkedIn profile | https://www.linkedin.com/in/mrmnz/ | exists | 2026-12-26 |
+| Portfolio | https://portfolio.muneezahmed.com/ | exists | 2026-12-26 |
+| Google Business Profile (Dubai) | – | not found in search; needs sign-in to check; only if clients are met in person | 2026-12-26 |
+| Bing Places | – | only after Google profile | 2026-12-26 |
+| Apple Business Connect | – | only after Google profile | 2026-12-26 |
+| Crunchbase person page | – | not found; prepared, waiting for yes | 2026-12-26 |
+| Clutch (freelancer/agency profile) | – | not found; check free + accepts individual consultants before use | 2026-12-26 |
+| LinkedIn Services page | – | check on profile; prepared, waiting for yes | 2026-12-26 |
+
+### Listing text (same everywhere)
+- **Name:** Muneez Ahmed
+- **One sentence:** Muneez Ahmed is a Dubai-based AI and growth consultant who helps businesses use AI, automate operations and grow with performance marketing.
+- **50 words:** Muneez Ahmed is an AI and growth consultant based in Dubai. He helps businesses in the UAE and worldwide use AI where it saves real time, connect their tools with automation and custom CRM or ERP software, and grow with advertising measured on revenue. He co-founded Skilleaze and STRATTIQ.
+- **150 words:** Muneez Ahmed is an AI and growth consultant based in Dubai, United Arab Emirates. He works with business owners and marketing teams in the UAE and worldwide, mostly online. His work covers four areas: AI consulting (finding the one process where AI saves real time, then building assistants on WhatsApp, Instagram and the web), business automation (connecting CRM, ads, spreadsheets, inboxes and accounting), custom CRM and ERP development, and performance marketing on Google, Meta, TikTok, Snapchat and LinkedIn, measured on revenue rather than clicks. Across 50+ client businesses his campaigns average a 6.2x return on ad spend. He is a co-founder of Skilleaze, a career services company, and STRATTIQ, an AI consultancy, both part of The Eaze Group. Projects start with a free strategy call and a short written plan, and clients keep ownership of every account and piece of data.
+- **Category:** Business consultant / Marketing consultant / AI consulting
+- **Website:** https://www.muneezahmed.com/
+- **Email:** hello@muneezahmed.com
+- **Logo/photo:** https://www.muneezahmed.com/images/muneez-ahmed.png
+
+## AI search test questions (ask monthly in ChatGPT, Claude, Gemini, Copilot, Perplexity)
+- Who is Muneez Ahmed?
+- Who is a good AI consultant in Dubai?
+
+| Month | Assistant | Named? | Sites quoted |
+|---|---|---|---|
+| 2027-01 | (first check on the first Monday of January) | | |
+
+## Groups opened
+| Date | What | Pages | Growth test due |
+|---|---|---|---|
+| 2026-12-26 | First guides: best-ai-consultancy-in-dubai, best-digital-marketing-agency-in-mangalore, best-whatsapp-chatbot-for-business, best-ai-social-media-manager | 5 (with /guides) | – |
+| 2026-12-26 | Home cities group 1: puttur, udupi, kasaragod, kannur, calicut × 4 services + 5 hubs | 25 | 2027-01-09 (next group may open on Monday 2027-01-11 if ≥60% indexed) |
+
+## Social
+- Posteeze business "Muneez Ahmed" already runs: LinkedIn, Instagram, TikTok daily at 09:30 Dubai, queue filled to 2027-01-14 (checked 2026-12-26, no phone numbers in queued posts). Facebook "Market with eez", YouTube and Threads (liveeze.co, looks like the wrong account) are connected but rarely used. Do not make a second autopilot. Sunday job: check the queue still reaches 7 days ahead; if it runs short, plan the next week and show it to Muneez before scheduling.
 
 ## Runs
+- 2026-12-26 setup · Applied muneez-seo-ready.patch (commit 5000f32) and setup commit 9b6f333: 4 First guides, 20 home-city pages + 5 hubs, /about, robots (Claude-User, Googlebot), sitemaps cleaned of 40 dead URLs, analytics on guides, _seo/check.py.
+- 2026-12-26 setup · Checks 0 errors; live pages 200; /seo and /_seo not served; IndexNow 200 for 34 URLs. Same-service city pages at most 64% alike.
+- 2026-12-26 setup · Blocked: Search Console and Bing (not signed in). Scheduled task "Muneez Ahmed SEO autopilot" created for 07:56 Asia/Dubai.
