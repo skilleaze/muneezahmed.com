@@ -3,11 +3,11 @@
 Newest entries at the top of "Runs". Three lines per run. Never write passwords, keys or customer details here.
 
 ## Needs Muneez
-- 2026-12-26 · **UAE city pages:** your commit "pudh new pages" (14 Nov) deleted 32 pages for Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah and Al Ain (hubs + 7 of 8 services; only ai-consulting is left). Links on /other-pages and on the 5 ai-consulting pages still point to them. The dead addresses were removed from the sitemaps. Decide: restore the 32 pages from git, or remove the links. Listed in `_seo/known-broken.txt`.
-- 2026-12-26 · **Listings:** approve the list and text below (one yes covers the list). Google Business Profile only if you meet clients in person in Dubai: confirm that and the real address.
+- 2026-12-26 · **Listings:** Muneez said yes on 2026-12-26 ("do everything that makes a good SEO") for Crunchbase person page and LinkedIn Services page with the text below; create them once he is signed in (never type passwords). Google Business Profile only if you meet clients in person in Dubai: confirm that and the real address.
 - 2026-12-26 · **Questions from setup:** (1) keep the old /country/city/service addresses (advice: keep) or move them? (2) which case studies may be named in new content?
 
 ## Settled
+- 2026-12-26 · UAE city pages: Muneez said "bring them back". Restored the 32 deleted pages from git and built the 12 service pages that never existed (each city now has a hub + all 8 services), localized, in sitemap.xml.
 - 2026-12-26 · The 4.9-star / 100-review rating in the home page data is real (Muneez confirmed on 2026-11-25 when the SEO work started). Keep it; do not ask again.
 
 ## Needs browser
@@ -49,12 +49,16 @@ Muneez signs in, then a run does the rest (about once a week, when he is at the 
 | Date | What | Pages | Growth test due |
 |---|---|---|---|
 | 2026-12-26 | First guides: best-ai-consultancy-in-dubai, best-digital-marketing-agency-in-mangalore, best-whatsapp-chatbot-for-business, best-ai-social-media-manager | 5 (with /guides) | – |
+| 2026-12-26 | UAE restore: abu-dhabi, sharjah, ajman, ras-al-khaimah, al-ain (hub + 8 services each; 32 restored, 12 new) | 44 | 2027-01-09 |
 | 2026-12-26 | Home cities group 1: puttur, udupi, kasaragod, kannur, calicut × 4 services + 5 hubs | 25 | 2027-01-09 (next group may open on Monday 2027-01-11 if ≥60% indexed) |
 
 ## Social
 - Posteeze business "Muneez Ahmed" already runs: LinkedIn, Instagram, TikTok daily at 09:30 Dubai, queue filled to 2027-01-14 (checked 2026-12-26, no phone numbers in queued posts). Facebook "Market with eez", YouTube and Threads (liveeze.co, looks like the wrong account) are connected but rarely used. Do not make a second autopilot. Sunday job: check the queue still reaches 7 days ahead; if it runs short, plan the next week and show it to Muneez before scheduling.
 
 ## Runs
+- 2026-12-26 13:30 manual · Restored 32 UAE pages deleted on 2026-11-14 and added 12 missing service pages (built from sister UAE pages with each city's own industries, areas and local section); fixed GA ID, WhatsApp number and tracker on them.
+- 2026-12-26 13:30 manual · Checks 0 errors, 0 warnings (known-broken list now empty). Same-service similarity 0.34–0.73 (sharjah vs ajman performance-marketing 0.73: give one a fuller local section on a later run).
+- 2026-12-26 13:30 manual · Listings approved by Muneez; still waiting for his sign-in. Search Console and Bing still need sign-in.
 - 2026-12-26 Sat 07:56 scheduled (AI search) · Improved one direct answer on /dubai/digital-marketing-consultant: the FAQ "What does a digital marketing consultant do?" was a 16-word fragment; now a full 58-word answer built only from facts already on the page (HTML and FAQ page data), dateModified and sitemap lastmod set to 2026-12-26. 1 page.
 - 2026-12-26 Sat 07:56 scheduled (AI search) · 2-minute check fine (key pages 200, llms.txt shows the STRATTIQ fix live); checks 0 errors (30 known warnings) before and after; page looked at 390 px and 1366 px, no script errors. Same fragment answer sits on 214 other old city pages (no generator in repo): fix up to 10 a day on later runs if useful.
 - 2026-12-26 Sat 07:56 scheduled (AI search) · Listing follow-up: Crunchbase person page still not found in web search; stays prepared, waiting for Muneez's yes. Nothing new needs Muneez.

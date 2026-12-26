@@ -1,7 +1,2 @@
 # Links that point to pages deleted on 2026-11-14 (commit fe1e76e). Waiting for Muneez:
 # restore the 32 UAE city pages, or remove the links. Remove a line once fixed.
-/united-arab-emirates/abu-dhabi
-/united-arab-emirates/sharjah
-/united-arab-emirates/ajman
-/united-arab-emirates/ras-al-khaimah
-/united-arab-emirates/al-ain
