@@ -56,6 +56,7 @@ Muneez signs in, then a run does the rest (about once a week, when he is at the 
 - Posteeze business "Muneez Ahmed" already runs: LinkedIn, Instagram, TikTok daily at 09:30 Dubai, queue filled to 2027-01-14 (checked 2026-12-26, no phone numbers in queued posts). Facebook "Market with eez", YouTube and Threads (liveeze.co, looks like the wrong account) are connected but rarely used. Do not make a second autopilot. Sunday job: check the queue still reaches 7 days ahead; if it runs short, plan the next week and show it to Muneez before scheduling.
 
 ## Runs
+- 2026-12-26 13:50 manual · Muneez asked for links from muneezahmed.com to every group site. Added "Companies in The Eaze Group" to /about: 14 live sites, brand-name links with one-line descriptions. Guide keyword links stay on the weekly plan (next Later guide from 2027-01-26) to avoid a link-scheme pattern.
 - 2026-12-26 13:30 manual · Restored 32 UAE pages deleted on 2026-11-14 and added 12 missing service pages (built from sister UAE pages with each city's own industries, areas and local section); fixed GA ID, WhatsApp number and tracker on them.
 - 2026-12-26 13:30 manual · Checks 0 errors, 0 warnings (known-broken list now empty). Same-service similarity 0.34–0.73 (sharjah vs ajman performance-marketing 0.73: give one a fuller local section on a later run).
 - 2026-12-26 13:30 manual · Listings approved by Muneez; still waiting for his sign-in. Search Console and Bing still need sign-in.
