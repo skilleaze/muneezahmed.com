@@ -23,7 +23,7 @@ Muneez signs in, then a run does the rest (about once a week, when he is at the 
 | Google Business Profile (Dubai) | – | not found in search; needs sign-in to check; only if clients are met in person | 2026-12-26 |
 | Bing Places | – | only after Google profile | 2026-12-26 |
 | Apple Business Connect | – | only after Google profile | 2026-12-26 |
-| Crunchbase person page | – | not found; prepared, waiting for yes | 2026-12-26 |
+| Crunchbase person page | submitted 2026-12-28 (name, Dubai, website, LinkedIn, bio); check it appears | 2026-12-28 |
 | Clutch (freelancer/agency profile) | – | free, but Clutch asks for verifiable full-time employees and leans to agencies (Brandeeze words): advise skip for this personal site | 2026-12-26 |
 | LinkedIn Services page | – | check on profile; prepared, waiting for yes | 2026-12-26 |
 
@@ -59,6 +59,8 @@ Muneez signs in, then a run does the rest (about once a week, when he is at the 
 - **Week to 2026-12-27:** (1) Setup done and the daily autopilot runs; site checks 0 errors on 2,079 pages, all key pages answer 200. (2) Live now: 4 First guides, 25 home-city pages (Puttur, Udupi, Kasaragod, Kannur, Calicut), 44 UAE city pages restored or added, /about with all Eaze Group sites. (3) Search Console sitemaps submitted and read; indexing requested for /about; Bing still needs your sign-in. (4) Posteeze posted daily on LinkedIn, Instagram and TikTok (18 published, 1 TikTok retry); queue is full to 2027-01-19, no phone numbers. (5) Waiting on you: Crunchbase and LinkedIn Services sign-in, Google Business Profile answer, and the two setup questions; next growth test 2027-01-09, first monthly report Monday 2027-01-04.
 
 ## Runs
+- 2026-12-28 manual · Crunchbase person profile submitted from Chrome (logged in as Tech.skilleaze); no founded orgs linked (Skilleaze/STRATTIQ have no Crunchbase pages; 'SkillEase' is another company). LinkedIn not signed in on the Mac Chrome; Bing still not signed in (stuck at Google consent).
+- 2026-12-28 manual · Links back to muneezahmed.com: live on strattiq.com, brandeeze.com, posteeze.com guides; queued in guides-later on skilleaze.com, liveeze.com, sourceaze.com, shopeeze.com, cvbuilder.skilleaze.com (their own autopilots open them weekly). None planned on whatseaze, clipeeze, matchiq, theeazegroup.com.
 - 2026-12-28 Mon 07:56 scheduled (growth test) · 2-minute check fine: /, /about, /guides, robots.txt (3 sitemaps), sitemap-index.xml, sitemap-home-cities.xml all 200; checks 0 errors, 0 warnings on 2,079 pages. Growth test not due (last groups opened 2026-12-26, due 2027-01-09), so no new group opened.
 - 2026-12-28 Mon 07:56 scheduled (growth test) · Improved what is live: the 5 UAE performance-marketing pages (abu-dhabi, sharjah, al-ain, ajman, ras-al-khaimah) said "1 hour behind Dubai" in the text and FAQ data while the same page said "same time as Dubai"; all UAE is one time zone, so fixed to "shares Dubai's time zone". dateModified and sitemap lastmod 2026-12-28. Commit 2b469d1. 5 pages.
 - 2026-12-28 Mon 07:56 scheduled (growth test) · Checks 0 errors before push and live; looked at sharjah page at 390 px and 1366 px (no overflow, no script errors); IndexNow 200 for 5 URLs. Nothing new needs Muneez; older items stay open. Next: first monthly report Monday 2027-01-04.
